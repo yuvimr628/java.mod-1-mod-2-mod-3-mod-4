@@ -1,0 +1,205 @@
+Recursion ---->>>>>> A function is called itself i.e. recursion.
+
+
+Types  ----->
+
+
+1] Direct recursion -  When a function is called itself directly i.e. direct recursion.
+
+     
+e.g. 1
+
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+        Hello(a-1);  // recursive function
+        System.out.println(a);
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);   // function call
+    }
+}
+
+
+
+
+
+e.g. 2
+
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+            if(a%2==0){
+        System.out.println(a);
+      }
+        Hello(a-1);  // recursive function
+    }
+}
+    public static void main(String[] args) {
+        Hello(10);   // function call
+    }
+}
+
+
+
+
+
+
+
+
+2] Indirect recursion - when a function is called indirectly i.e. when two or more functions are called each other.
+
+  e.g.  When a function A calls function B and function B calls function A.
+
+
+e.g.
+
+class Main {
+    static void Hello(int a){
+        if(a>=0){
+        Hi(a-1);  // recursive function
+        System.out.println(a);
+    }
+    }
+    static void Hi(int a){
+        if(a>0){
+        Hello(a-2);  // recursive function
+        System.out.println(a);
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);   // function call
+    }
+}
+
+
+
+
+
+
+
+3] Head recursion - When a function is called first or initially i.e. head or non-tail recursion.
+
+
+
+e.g.
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+        Hello(a-1);  // recursive function
+        System.out.println(a);
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);   // function call
+    }
+}
+
+
+
+
+
+
+
+4] Tail recursion - When a function is called at last i.e. tail recursion.
+
+
+e.g.
+
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+        System.out.println(a);
+        Hello(a-1);  // recursive function
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);   // function call
+    }
+}
+
+
+
+
+
+
+
+5] Tree recursion - when a function is called itself more than one i.e. tree recursion.
+
+
+
+e.g.
+
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+        Hello(a-1);  // recursive function
+        Hello(a-3);  // recursive function
+        Hello(a-2);  // recursive function
+        Hello(a-1);  // recursive function
+        System.out.println(a);
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);  // function call
+    }
+}
+
+
+
+
+
+
+
+6] Linear recursion  -  A function is called itself only once i.e. linear recursion.
+
+
+e.g.
+
+
+class Main {
+    static void Hello(int a){   // recursive definition
+        if(a>=0){
+        Hello(a-1);  // recursive function
+        System.out.println(a);
+    }
+    }
+    public static void main(String[] args) {
+        Hello(5);   // function call
+    }
+}
+
+
+
+
+
+
+
+7] Nested recursion -   A recursion is inside another recursion.
+            
+       i.e. recursive function will pass the parameters as a recursive call.
+
+
+e.g.
+
+
+class Main {
+    static int Hello(int a){
+    if (a > 100)
+        return a - 10;
+  
+    return Hello(Hello(a + 11));   // nested recursive call
+}
+
+    public static void main(String[] args) {
+       System.out.println(Hello(50));
+    }
+}
+
+
